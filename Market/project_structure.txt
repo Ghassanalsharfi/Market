@@ -1,0 +1,88 @@
+Folder PATH listing
+Volume serial number is 3AA6-E096
+C:.
+|   .gitignore
+|   project_structure.txt
+|   README.md
+|   
++---app
+|   |   bootstrap.php
+|   |   
+|   +---config
+|   |       app.php
+|   |       database.php
+|   |       
+|   +---controllers
+|   |       AdminProductsController.php
+|   |       AdminUsersController.php
+|   |       AuthController.php
+|   |       
+|   +---helpers
+|   |       ActivityLogger.php
+|   |       
+|   +---middleware
+|   |       admin.php
+|   |       auth.php
+|   |       
+|   \---models
+|           Product.php
+|           Store.php
+|           
++---database
+|       market.sql
+|       
++---public
+|   |   404.php
+|   |   cart.php
+|   |   checkout.php
+|   |   index.php
+|   |   login.php
+|   |   logout.php
+|   |   product.php
+|   |   products.php
+|   |   profile.php
+|   |   register.php
+|   |   store.php
+|   |   
+|   +---api
+|   |   \---cart
+|   |           add.php
+|   |           remove.php
+|   |           update.php
+|   |           
+|   +---css
+|   |       seller-dashboard.css
+|   |       style.css
+|   |       
+|   \---uploads
+|       \---products
+|               .gitkeep
+|               product_696114277b8e2.png
+|               product_696114277f058.png
+|               product_6961142780ff5.png
+|               product_696116b20e51e.jpg
+|               product_696116b2106fd.jpg
+|               product_696117334ecb5.jpg
+|               product_69611733519f6.jpg
+|               product_69611773aa212.jpg
+|               product_69611773ac679.jpg
+|               product_69611802c32f8.jpg
+|               product_696118ae41bf6.jpg
+|               product_696118cf1dd26.jpg
+|               product_6971354c10eb9.jpg
+|               product_6971379d67212.jpg
+|               
+\---views
+    +---admin
+    |   |   dashboard.php
+    |   |   orders.php
+    |   |   products.php
+    |   |   users.php
+    |   |   
+    |   \---layouts
+    |           layout.php
+    |           
+    \---layouts
+            footer.php
+            header.php
+            
